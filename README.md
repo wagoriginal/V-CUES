@@ -1,6 +1,6 @@
-# v-cues Open Source
+# V-CUES Open Source
 
-This repository contains the open-source runtime and analysis code for our multimodal search-agent experiments.
+This repository contains the open-source runtime and analysis code for our framework V-CUES.
 
 ## Repository structure
 
@@ -17,8 +17,8 @@ This repository contains the open-source runtime and analysis code for our multi
 We recommend using a fresh conda environment.
 
 ```bash
-conda create -n prism_open_source python=3.11 -y
-conda activate prism_open_source
+conda create -n v-cues python=3.11 -y
+conda activate v-cues
 pip install -r requirements.txt
 ```
 
@@ -67,7 +67,6 @@ This repository does not include benchmark data. The default scripts expect the 
 benchmark/MMSearchPlus/
   train.json
   test.json
-  smoke8.json
   images/
 ```
 
@@ -127,7 +126,7 @@ E_LIBRARY_DIR=/path/to/E_lib bash eval/run_eval.sh
 Optional related overrides:
 
 ```bash
-E_TOP_K=3 E_ATTACH_IMAGES=1 E_LIBRARY_DIR=/path/to/E_lib bash eval/run_eval.sh
+E_TOP_K=3 E_LIBRARY_DIR=/path/to/E_lib bash eval/run_eval.sh
 ```
 
 ## Online adaptation
@@ -220,5 +219,3 @@ Typical outputs include:
 - `output/`: evaluation runs, rollout traces, summaries, and adaptation logs
 - `memory_bank/experience_<bench>_<stamp>/`: adapted skill snapshots
 - local cache directories created by analysis scripts
-
-
