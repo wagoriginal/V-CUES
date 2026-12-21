@@ -1,6 +1,7 @@
 # V-CUES Open Source
 
-This repository contains the open-source runtime and analysis code for our framework V-CUES.
+This repository contains the open-source runtime and analysis code for "V-CUES: Improving Multimodal Search Agents by Centering Visual-Cue
+Utilization via Experience and Skills".
 
 ## Repository structure
 
